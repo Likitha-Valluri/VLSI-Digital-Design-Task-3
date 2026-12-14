@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail
+T01,Normal input,1,1,    PASS
+T02,Missing or empty input,                     x,                     x,    PASS
+T03,Constraint violation,                     x,                     x,    PASS
